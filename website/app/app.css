@@ -1,10 +1,10 @@
 @import "tailwindcss" source(".");
 
 @theme {
-  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif,
+  --font-sans: "Sora", ui-sans-serif, system-ui, sans-serif,
     "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
-  --font-heading: "Manrope", sans-serif;
-  --font-body: "DM Sans", sans-serif;
+  --font-heading: "Sora", sans-serif;
+  --font-body: "Sora", sans-serif;
   --font-mono: "JetBrains Mono", monospace;
 }
 
